@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataViz Pro | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">DataViz<span>Pro</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-header">
+    <h1>Student Performance Dashboard</h1>
+    <p>Explore student academic performance through interactive charts</p>
+</section>
+
+<main class="page-content">
+
+    <div class="panel">
+        <h2>Upload Dataset</h2>
+        <p>Select a CSV file with Student, Department, Gender,
+           Study_Hours, Attendance and Marks columns.</p>
+
+        <input type="file" id="csvFile" accept=".csv">
+        <p id="status">Loading sample dataset...</p>
+    </div>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Students</p>
+            <h2 id="totalStudents">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Average Marks</p>
+            <h2 id="averageMarks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Highest Marks</p>
+            <h2 id="highestMarks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Average Attendance</p>
+            <h2 id="averageAttendance">0%</h2>
+        </div>
+    </section>
+
+    <section class="analysis">
+
+        <div class="chart-card">
+            <h3>Student Marks Comparison</h3>
+            <canvas id="marksChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Department Distribution</h3>
+            <canvas id="departmentChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Study Hours vs Marks</h3>
+            <canvas id="studyChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Attendance Distribution</h3>
+            <canvas id="attendanceChart"></canvas>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 DataVizPro | Data Visualization Project</p>
+</footer>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

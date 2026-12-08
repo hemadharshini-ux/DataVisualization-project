@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataViz Pro | Data Analysis</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">DataViz<span>Pro</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a class="active" href="analysis.html">Analysis</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-header">
+    <h1>Exploratory Data Analysis</h1>
+    <p>Understand patterns, distributions and relationships in data</p>
+</section>
+
+<main class="page-content">
+
+    <div class="panel">
+        <h2>Analysis Overview</h2>
+        <p>
+            Exploratory Data Analysis (EDA) helps understand
+            datasets using statistics and visualizations.
+            The following analysis uses student performance data.
+        </p>
+        <p id="analysisStatus">Loading sample dataset...</p>
+    </div>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Mean Marks</p>
+            <h2 id="meanMarks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Median Marks</p>
+            <h2 id="medianMarks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Minimum Marks</p>
+            <h2 id="minMarks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Maximum Marks</p>
+            <h2 id="maxMarks">0</h2>
+        </div>
+    </section>
+
+    <section class="analysis">
+
+        <div class="chart-card">
+            <h3>Marks Distribution – Histogram</h3>
+            <canvas id="histogramChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Attendance vs Marks</h3>
+            <canvas id="attendanceMarksChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Average Marks by Department</h3>
+            <canvas id="departmentMarksChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>Study Hours Distribution</h3>
+            <canvas id="studyHoursChart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="panel">
+        <h2>Statistical Summary</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Marks</th>
+                        <th>Attendance</th>
+                        <th>Study Hours</th>
+                    </tr>
+                </thead>
+
+                <tbody id="statisticsBody"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Key Insights</h2>
+        <ul id="insightsList" class="insights-list"></ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 DataVizPro | Data Visualization Project</p>
+</footer>
+
+<script src="js/analysis.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataViz Pro | Dataset</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">DataViz<span>Pro</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a class="active" href="dataset.html">Dataset</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-header">
+    <h1>Dataset Explorer</h1>
+    <p>Upload, search, preview and download your dataset</p>
+</section>
+
+<main class="page-content">
+
+    <section class="panel">
+        <h2>Upload CSV Dataset</h2>
+        <p>Select a CSV file from your computer.</p>
+        <input type="file" id="csvFile" accept=".csv">
+        <button class="action-btn" id="loadSample">Load Sample Dataset</button>
+        <p id="datasetStatus">Loading sample dataset...</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Records</p>
+            <h2 id="totalRecords">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Total Columns</p>
+            <h2 id="totalColumns">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Missing Values</p>
+            <h2 id="missingValues">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Dataset Size</p>
+            <h2 id="datasetSize">0 KB</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+        <div class="dataset-heading">
+            <h2>Dataset Preview</h2>
+            <button class="action-btn" id="downloadBtn">
+                Download CSV
+            </button>
+        </div>
+
+        <input type="text" id="searchInput"
+               placeholder="Search records...">
+
+        <div class="table-wrapper">
+            <table>
+                <thead id="tableHead"></thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="recordCount">Showing 0 records</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 DataVizPro | Data Visualization Project</p>
+</footer>
+
+<script src="js/dataset.js"></script>
+</body>
+</html>
